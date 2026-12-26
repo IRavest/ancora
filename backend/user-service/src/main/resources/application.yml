@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: user-service
+  datasource:
+    url: jdbc:postgresql://${USER_DB_HOST:localhost}:${USER_DB_PORT:5432}/${USER_DB_NAME:gamehub_users}
+    username: ${USER_DB_USER:gamehub}
+    password: ${USER_DB_PASSWORD:gamehub_dev_pass}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 8082
