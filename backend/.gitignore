@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Java & Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+*.log
+hs_err_pid*
+.mvn/timing.properties
+
+# IntelliJ IDEA & VS Code
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.vscode/
+
+# Node & Frontend (Vite / React)
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
