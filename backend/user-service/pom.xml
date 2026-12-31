@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>dev.iravest.gamehub</groupId>
-        <artifactId>gamehub-backend</artifactId>
+        <groupId>dev.iravest.ancora</groupId>
+        <artifactId>ancora-backend</artifactId>
         <version>0.1.0-SNAPSHOT</version>
     </parent>
 

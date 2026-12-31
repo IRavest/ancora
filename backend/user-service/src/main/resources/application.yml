@@ -2,9 +2,9 @@ spring:
   application:
     name: user-service
   datasource:
-    url: jdbc:postgresql://${USER_DB_HOST:localhost}:${USER_DB_PORT:5432}/${USER_DB_NAME:gamehub_users}
-    username: ${USER_DB_USER:gamehub}
-    password: ${USER_DB_PASSWORD:gamehub_dev_pass}
+    url: jdbc:postgresql://${USER_DB_HOST:localhost}:${USER_DB_PORT:5432}/${USER_DB_NAME:ancora_users}
+    username: ${USER_DB_USER:ancora}
+    password: ${USER_DB_PASSWORD:ancora_dev_pass}
   jpa:
     hibernate:
       ddl-auto: validate
