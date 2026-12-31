@@ -1,6 +1,9 @@
 package dev.iravest.gamehub.user.repository;
 
 import dev.iravest.gamehub.user.entity.User;
+import dev.iravest.gamehub.user.entity.UserStatus;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;
@@ -17,4 +20,6 @@ public interface UserRepository extends JpaRepository<User, UUID> {
     boolean existsByEmailAndIdNot(String email, UUID id);
 
     boolean existsByPhoneAndIdNot(String phone, UUID id);
+
+    Page<User> findAllByStatus(UserStatus status, Pageable pageable);
 }
