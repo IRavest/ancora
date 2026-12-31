@@ -18,17 +18,10 @@
 
     <name>Ancora Backend</name>
     <description>Parent POM for Ancora microservices</description>
-    <modules>
-        <module>user-service</module>
-        <module>user-service</module>
-    </modules>
 
-    <!-- Microservices will be registered here as modules -->
-    <!--
     <modules>
         <module>user-service</module>
     </modules>
-    -->
 
     <properties>
         <java.version>21</java.version>
